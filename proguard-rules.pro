@@ -1,3 +1,0 @@
--keep public class com.joybeat.app.MainActivity
--keep public class com.joybeat.app.AudioForegroundService
--keep public class com.joybeat.app.DeviceEventReceiver
